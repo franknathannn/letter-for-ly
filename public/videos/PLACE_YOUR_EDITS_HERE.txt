@@ -1,0 +1,8 @@
+To make your edits play in the app, place your video files (.mp4) in this folder and name them exactly as follows:
+
+1. about-you.mp4         (for the "About You" box)
+2. fortnight.mp4         (for the "Fortnight" box)
+3. kanibalismo.mp4       (for the "Pag-Ibig ay Kanibalismo" box)
+4. a-thousand-years.mp4  (for the "A Thousand Years" box)
+
+Ensure they are high-quality, mobile-friendly .mp4 files. If a file is missing, the player will show an option to play a default online sample stream instead.

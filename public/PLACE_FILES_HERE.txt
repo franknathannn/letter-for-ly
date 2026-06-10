@@ -1,0 +1,8 @@
+Drop your files into this /public folder:
+
+  about-you.mp3   — The 1975 audio file
+  fortnight.mp3   — Taylor Swift audio file
+  ay-art.jpg      — About You album art
+  ft-art.jpg      — Fortnight album art
+
+The app will load them automatically on startup.
