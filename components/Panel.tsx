@@ -72,11 +72,14 @@ export default function Panel({ song, isActive }: Props) {
       )}
     >
       {/* ── atmosphere ── */}
-      {isAy && <AyAtmosphere />}
-      {!isAy && <FtAtmosphere />}
+      {!showReplay && isAy && <AyAtmosphere />}
+      {!showReplay && !isAy && <FtAtmosphere />}
 
       {/* ── inner ── */}
-      <div className="relative z-10 flex flex-col h-full w-full min-h-0 overflow-hidden">
+      <div className={clsx(
+        "relative z-10 flex flex-col h-full w-full min-h-0 overflow-hidden",
+        showReplay && "hidden"
+      )}>
 
         {/* header */}
         <div className="flex items-start gap-4 px-[clamp(18px,4vw,36px)] pt-[clamp(18px,3vh,32px)] flex-shrink-0">
@@ -152,32 +155,34 @@ export default function Panel({ song, isActive }: Props) {
         )} />
 
         {/* lyrics */}
-        <div className={clsx(
-          "flex-1 overflow-y-auto pb-[clamp(60px,8vh,90px)] px-[clamp(18px,4vw,36px)] lyric-scroll",
-          isAy ? "ay-scroll" : "ft-scroll"
-        )}>
-          {rendered.map((item, ri) => {
-            if (item.type === "section") {
+        {!showReplay && (
+          <div className={clsx(
+            "flex-1 overflow-y-auto pb-[clamp(60px,8vh,90px)] px-[clamp(18px,4vw,36px)] lyric-scroll",
+            isAy ? "ay-scroll" : "ft-scroll"
+          )}>
+            {rendered.map((item, ri) => {
+              if (item.type === "section") {
+                return (
+                  <span key={`sec-${ri}`} className={clsx(
+                    "block text-[9.5px] tracking-[0.18em] uppercase mt-[clamp(16px,2.5vh,26px)] mb-2 font-medium",
+                    isAy ? "text-ay-muted" : "text-ft-muted"
+                  )}>
+                    {item.text}
+                  </span>
+                );
+              }
               return (
-                <span key={`sec-${ri}`} className={clsx(
-                  "block text-[9.5px] tracking-[0.18em] uppercase mt-[clamp(16px,2.5vh,26px)] mb-2 font-medium",
-                  isAy ? "text-ay-muted" : "text-ft-muted"
-                )}>
-                  {item.text}
-                </span>
+                <LyricLine
+                  key={`line-${item.idx}`}
+                  text={item.line.text}
+                  italic={item.line.italic}
+                  lineState={getState(item.idx)}
+                  theme={song.theme}
+                />
               );
-            }
-            return (
-              <LyricLine
-                key={`line-${item.idx}`}
-                text={item.line.text}
-                italic={item.line.italic}
-                lineState={getState(item.idx)}
-                theme={song.theme}
-              />
-            );
-          })}
-        </div>
+            })}
+          </div>
+        )}
       </div>
 
       {mounted && typeof document !== "undefined" && createPortal(

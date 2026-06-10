@@ -321,23 +321,20 @@ export default function RomanticReplay({ song, isActive, audioState, onToggleMus
 
           {/* Floating Glassy Active Lyric */}
           <div className="w-full max-w-2xl min-h-[56px] flex items-center justify-center bg-black/45 backdrop-blur-lg rounded-2xl border border-white/5 shadow-2xl px-6 py-2.5 text-center">
-            <AnimatePresence mode="wait">
-              <motion.p
-                key={activeLyric || "intro"}
-                initial={{ y: 8, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                exit={{ y: -8, opacity: 0 }}
-                transition={{ duration: 0.35, ease: "easeOut" }}
-                className={clsx(
-                  "font-cormorant font-light text-[clamp(16px,2.2vw,22px)] leading-relaxed tracking-wide",
-                  isAy
-                    ? "text-ay-text [text-shadow:0_0_15px_rgba(123,111,255,0.4)]"
-                    : "text-[#f7efe2] [text-shadow:0_0_15px_rgba(184,92,56,0.4)]"
-                )}
-              >
-                {activeLyric || "♪ Instrumental Intro ♪"}
-              </motion.p>
-            </AnimatePresence>
+            <motion.p
+              key={activeLyric || "intro"}
+              initial={{ opacity: 0, y: 4 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, ease: "easeOut" }}
+              className={clsx(
+                "font-cormorant font-light text-[clamp(16px,2.2vw,22px)] leading-relaxed tracking-wide",
+                isAy
+                  ? "text-ay-text [text-shadow:0_0_15px_rgba(123,111,255,0.4)]"
+                  : "text-[#f7efe2] [text-shadow:0_0_15px_rgba(184,92,56,0.4)]"
+              )}
+            >
+              {activeLyric || "♪ Instrumental Intro ♪"}
+            </motion.p>
           </div>
         </header>
 

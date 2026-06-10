@@ -6,52 +6,193 @@
   "mp3": "/fortnight.mp3",
   "theme": "ft",
   "lines": [
-    { "t": 3.58, "text": "I was supposed to be sent away", "section": "Verse 1" },
-    { "t": 6.88, "text": "But they forgot to come and get me" },
-    { "t": 13.26, "text": "I was a functioning alcoholic" },
-    { "t": 16.35, "text": "'Til nobody noticed my new aesthetic" },
-    { "t": 24.09, "text": "All of this to say, I hope you're okay", "section": "Pre-Chorus" },
-    { "t": 30.00, "text": "But you're the reason" },
-    { "t": 35.00, "text": "And no one here's to blame" },
-    { "t": 39.00, "text": "But what about your quiet treason?" },
-    { "t": 41.85, "text": "And for a fortnight there, we were forever running", "section": "Chorus" },
-    { "t": 46.43, "text": "Run into you sometimes, ask about the weather" },
-    { "t": 51.33, "text": "Now you're in my backyard turned into good neighbors" },
-    { "t": 56.45, "text": "Your wife waters flowers, I want to kill her" },
-    { "t": 63.48, "text": "All my mornings are Monday stuck in an endless February", "section": "Verse 2" },
-    { "t": 73.05, "text": "I took the miracle move-on drug" },
-    { "t": 76.88, "text": "The effects were temporary" },
-    { "t": 81.74, "text": "And I love you, it's ruining my life", "section": "Pre-Chorus" },
-    { "t": 87.15, "text": "I love you, its ruining my life" },
-    { "t": 92.30, "text": "I touched you for only a fortnight" },
-    { "t": 97.30, "text": "I touched you, but I touched you" },
-    { "t": 101.76, "text": "And for a fortnight there, we were forever running", "section": "Chorus" },
-    { "t": 106.94, "text": "Run into you sometimes, ask about the weather" },
-    { "t": 111.41, "text": "Now you're in my backyard turned into good neighbors" },
-    { "t": 116.53, "text": "Your wife waters flowers, I want to kill her" },
-    { "t": 121.66, "text": "And for a fortnight there, we were together running", "section": "Post-Chorus" },
-    { "t": 126.86, "text": "Run into you sometimes, comment on my sweater" },
-    { "t": 131.46, "text": "Now you're at the mailbox turned into good neighbors" },
-    { "t": 136.50, "text": "My husband is cheating, I want to kill him" },
-    { "t": 142.26, "text": "I love you, it's ruining my life", "section": "Chorus" },
-    { "t": 147.01, "text": "I love you, it's ruining my life" },
-    { "t": 152.29, "text": "I touched you for only a fortnight" },
-    { "t": 157.06, "text": "I touched you, I touched you" },
-    { "t": 162.18, "text": "I love you, it's ruining my life" },
-    { "t": 167.07, "text": "I love you, it's ruining my life" },
-    { "t": 172.13, "text": "I touched you for only a fortnight" },
-    { "t": 177.13, "text": "I touched you, I touched you" },
-    { "t": 181.87, "text": "Thought of calling ya, but you won't pick up", "section": "Bridge" },
-    { "t": 186.66, "text": "Another fortnight lost in America" }
+    {
+      "t": 3.58,
+      "text": "I was supposed to be sent away",
+      "section": "Verse 1"
+    },
+    {
+      "t": 6.88,
+      "text": "But they forgot to come and get me"
+    },
+    {
+      "t": 13.26,
+      "text": "I was a functioning alcoholic"
+    },
+    {
+      "t": 16.35,
+      "text": "'Til nobody noticed my new aesthetic"
+    },
+    {
+      "t": 24.09,
+      "text": "All of this to say, I hope you're okay",
+      "section": "Pre-Chorus"
+    },
+    {
+      "t": 30.00,
+      "text": "But you're the reason"
+    },
+    {
+      "t": 35.00,
+      "text": "And no one here's to blame"
+    },
+    {
+      "t": 39.00,
+      "text": "But what about your quiet treason?"
+    },
+    {
+      "t": 41.85,
+      "text": "And for a fortnight there, we were forever running",
+      "section": "Chorus"
+    },
+    {
+      "t": 46.43,
+      "text": "Run into you sometimes, ask about the weather"
+    },
+    {
+      "t": 51.33,
+      "text": "Now you're in my backyard turned into good neighbors"
+    },
+    {
+      "t": 56.45,
+      "text": "Your wife waters flowers, I want to kill her"
+    },
+    {
+      "t": 63.48,
+      "text": "All my mornings are Monday stuck in an endless February",
+      "section": "Verse 2"
+    },
+    {
+      "t": 73.05,
+      "text": "I took the miracle move-on drug"
+    },
+    {
+      "t": 76.88,
+      "text": "The effects were temporary"
+    },
+    {
+      "t": 81.74,
+      "text": "And I love you, it's ruining my life",
+      "section": "Pre-Chorus"
+    },
+    {
+      "t": 87.15,
+      "text": "I love you, its ruining my life"
+    },
+    {
+      "t": 92.30,
+      "text": "I touched you for only a fortnight"
+    },
+    {
+      "t": 97.30,
+      "text": "I touched you, but I touched you"
+    },
+    {
+      "t": 101.76,
+      "text": "And for a fortnight there, we were forever running",
+      "section": "Chorus"
+    },
+    {
+      "t": 106.94,
+      "text": "Run into you sometimes, ask about the weather"
+    },
+    {
+      "t": 111.41,
+      "text": "Now you're in my backyard turned into good neighbors"
+    },
+    {
+      "t": 116.53,
+      "text": "Your wife waters flowers, I want to kill her"
+    },
+    {
+      "t": 121.66,
+      "text": "And for a fortnight there, we were together running",
+      "section": "Post-Chorus"
+    },
+    {
+      "t": 126.86,
+      "text": "Run into you sometimes, comment on my sweater"
+    },
+    {
+      "t": 131.46,
+      "text": "Now you're at the mailbox turned into good neighbors"
+    },
+    {
+      "t": 136.50,
+      "text": "My husband is cheating, I want to kill him"
+    },
+    {
+      "t": 142.26,
+      "text": "I love you, it's ruining my life",
+      "section": "Chorus"
+    },
+    {
+      "t": 147.01,
+      "text": "I love you, it's ruining my life"
+    },
+    {
+      "t": 152.29,
+      "text": "I touched you for only a fortnight"
+    },
+    {
+      "t": 157.06,
+      "text": "I touched you, I touched you"
+    },
+    {
+      "t": 162.18,
+      "text": "I love you, it's ruining my life"
+    },
+    {
+      "t": 167.07,
+      "text": "I love you, it's ruining my life"
+    },
+    {
+      "t": 172.13,
+      "text": "I touched you for only a fortnight"
+    },
+    {
+      "t": 177.13,
+      "text": "I touched you, I touched you"
+    },
+    {
+      "t": 181.87,
+      "text": "Thought of calling ya, but you won't pick up",
+      "section": "Bridge"
+    },
+    {
+      "t": 186.66,
+      "text": "Another fortnight lost in America"
+    }
   ],
   "letters": [
-    { "t": 0, "text": "Sometimes love is a whirlwind, capturing us completely in a fortnight and lasting for eternity." },
-    { "t": 20, "text": "No matter where we are, even as neighbors or miles apart, my soul only beats for you." },
-    { "t": 45, "text": "I want you to know you are my absolute favorite escape, my miracle, and my heart's destination." },
-    { "t": 75, "text": "You are the one who makes my life beautifully chaotic. I touched you, and I knew I was yours." },
-    { "t": 110, "text": "Let's run together, building our own world block by block, heart to heart." },
-    { "t": 145, "text": "Loving you is the sweetest thing I've ever known. It fills every single day of my life." },
-    { "t": 180, "text": "You are my home, my partner, and my dream come true. I love you, always." }
+    {
+      "t": 0,
+      "text": "Sometimes love is a whirlwind, capturing us completely in a fortnight and lasting for eternity."
+    },
+    {
+      "t": 20,
+      "text": "No matter where we are, even as neighbors or miles apart, my soul only beats for you."
+    },
+    {
+      "t": 45,
+      "text": "I want you to know you are my absolute favorite escape, my miracle, and my heart's destination."
+    },
+    {
+      "t": 75,
+      "text": "You are the one who makes my life beautifully chaotic. I touched you, and I knew I was yours."
+    },
+    {
+      "t": 110,
+      "text": "Let's run together, building our own world block by block, heart to heart."
+    },
+    {
+      "t": 145,
+      "text": "Loving you is the sweetest thing I've ever known. It fills every single day of my life."
+    },
+    {
+      "t": 180,
+      "text": "You are my home, my partner, and my dream come true. I love you, always."
+    }
   ],
   "letterParagraphs": [
     "I thought this was our last photobooth, but I was wrong... There's more :)",
@@ -63,8 +204,8 @@
     "I love you as always and you will always be my fortnight love. Thank you so much, and mahal na mahal kita. Thank you for the chance! :)"
   ],
   "photoCaptions": [
-    "Our favorite memory together 🤍",
-    "Holding you close in our happy place ✨",
+    "Our favorite memory together",
+    "Holding you close in our happy place",
     "I took the miracle move-on drug, but you're still my only choice",
     "Your smile is my absolute favorite view",
     "With you, every day feels like forever",
